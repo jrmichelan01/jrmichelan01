@@ -1,6 +1,6 @@
 # Olá, eu sou o Junior 👋
 
-Estudante de Análise e Desenvolvimento de Sistemas na Unimar (conclusão prevista para o fim de 2027),
+ # Estudante de Análise e Desenvolvimento de Sistemas na Unimar (conclusão prevista para o fim de 2027),
 em transição da área de segurança para TI, com foco em QA (teste de software).
 
 ## O que estou estudando
