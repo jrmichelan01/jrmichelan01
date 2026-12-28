@@ -1,106 +1,19 @@
-# Olá, Sejam Bem Vindo ao meu GiHub
-🎓 Estudante de Análise e Desenvolvimento de Sistemas (ADS)
+# Olá, eu sou o Junior 👋
 
+Estudante de Análise e Desenvolvimento de Sistemas na Unimar (conclusão prevista para o fim de 2027),
+em transição da área de segurança para TI, com foco em QA (teste de software).
 
-🚀 Estudante de Análise de Dados, Excel, SQL, Power BI
+## O que estou estudando
 
+- Python e lógica de programação
+- Excel (curso de Análise de Dados em andamento)
 
-💻 Focado em Python e sistemas  
+## Projetos
 
+- **[Escala 12x36](https://jrmichelan01.github.io/Escala-de-Plant-o/)** — app para montar e anotar a escala de plantão 12x36, com calendário limpo para cada pessoa. Código em [Escala-de-Plant-o](https://github.com/jrmichelan01/Escala-de-Plant-o).
+- **[ConectaDoa](https://github.com/jrmichelan01/ConectaDoa)** — sistema de cadastro e consulta de doações, Projeto Integrador Extensionista II da Unimar (JavaScript, Node.js, Express, MySQL e Vite).
+- **[Lógica — Sistema de Segurança Prisional](https://github.com/jrmichelan01/Logica-Sistema-Seguranca-Prisional)** — exercícios de lógica em Python aplicados a rotinas de segurança prisional.
 
-🚀 Em busca de estágio  
+## Contato
 
-
-
-
-
-## 💻Estudando ##
-
-- Unimar Universidade de Marília.
-- Cursando Universo BI.
-- Cursando BootCamp DIO.
-
-
-
-
-## 📌 Projetos
-- Sistema Prisional
-- Em desenvolvimento...** https://github.com/jrmichelan01/jrmichelan01/edit/main/README.md
-
-## Linguagem em Aprendizado ##
-
-<img width="128" height="128" alt="Pagina2" src="https://github.com/user-attachments/assets/9230b0b0-243b-442c-8477-c7444383cb81" />
-
-<div align="left">
-  <a href="https://www.instagram.com/michelan.junior?igsh=MWM4c3h5YWZuMnF3ag==" target="_blank">
-    <img src="https://img.shields.io/static/v1?message=Instagram&logo=instagram&label=&color=E4405F&logoColor=white&labelColor=&style=for-the-badge" height="35" alt="instagram logo"  />
-  </a>
-  <a href="https://www.linkedin.com/in/junior-michelan-541229170/" target="_blank">
-    <img src="https://img.shields.io/static/v1?message=LinkedIn&logo=linkedin&label=&color=0077B5&logoColor=white&labelColor=&style=for-the-badge" height="35" alt="linkedin logo"  />
-  </a>
-  <a href="jrmichelan01@gmail.com" target="_blank">
-    <img src="https://img.shields.io/static/v1?message=Gmail&logo=gmail&label=&color=D14836&logoColor=white&labelColor=&style=for-the-badge" height="35" alt="gmail logo"  />
-  </a>
-  <a href="14996347850" target="_blank">
-    <img src="https://img.shields.io/static/v1?message=Whatsapp&logo=whatsapp&label=&color=25D366&logoColor=white&labelColor=&style=for-the-badge" height="35" alt="whatsapp logo"  />
-  </a>
-</div>
-
-
-# 🛡️ Sistema de Controle de Acesso Prisional
-
-Projeto desenvolvido para simular um sistema de eclusa automatizada em ambiente de alta segurança.
-
-## 🚀 Funcionalidades
-
-- Controle de abertura de portões (eclusa)
-- Sistema de autenticação (placa + RE)
-- Timeout de segurança
-- Registro de logs
-
-## 🧠 Conceitos aplicados
-
-- Lógica de programação
-- Estruturas condicionais
-- Tratamento de exceções
-- Simulação de sistema crítico
-
-## 💻 Tecnologias
-
-- Python
-
-## ▶️ Como executar
-
-```bash
-python main.py
-# Sistema Prisional
-
-Este é um sistema de simulação para controle de portões em um ambiente prisional, desenvolvido em Python.
-
-## Funcionalidades
-
-- **Controle de Portões**: Gerencia o estado dos portões A e B (aberto/fechado).
-- **Autenticação**: Verifica placa e RE para liberar acesso.
-- **Alarme**: Sistema de alarme para segurança.
-- **Timeout**: Limite de tempo para entrada de veículos.
-
-## Como Usar
-
-1. Execute o script Python:
-   ```bash
-   python app.py
-   ```
-
-2. Siga as instruções no terminal para autenticar e controlar os portões.
-
-## Estrutura do Código
-
-- `SistemaPrisional`: Classe principal com métodos para controle dos portões e autenticação.
-
-## Requisitos
-
-- Python 3.x
-
-## Exemplo de Uso
-
-Digite a placa e RE quando solicitado. O sistema abrirá o portão A se autenticado, aguardará o veículo e abrirá o portão B.
+- LinkedIn: https://www.linkedin.com/in/junior-michelan-541229170
